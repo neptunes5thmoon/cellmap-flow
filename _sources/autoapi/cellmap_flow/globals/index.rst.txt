@@ -1,0 +1,65 @@
+cellmap_flow.globals
+====================
+
+.. py:module:: cellmap_flow.globals
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   cellmap_flow.globals.input_norms
+   cellmap_flow.globals.postprocess
+   cellmap_flow.globals.viewer
+   cellmap_flow.globals.g
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   cellmap_flow.globals.Flow
+
+
+Module Contents
+---------------
+
+.. py:data:: input_norms
+   :value: []
+
+
+.. py:data:: postprocess
+   :value: []
+
+
+.. py:data:: viewer
+   :value: None
+
+
+.. py:class:: Flow
+
+   .. py:method:: to_dict()
+
+
+   .. py:method:: get_output_dtype(model_output_dtype=None)
+
+
+   .. py:method:: run(zarr_path, model_configs, queue='gpu_h100', charge_group='cellmap', input_normalizers=None, post_processors=None)
+      :classmethod:
+
+
+
+   .. py:method:: stop()
+      :classmethod:
+
+
+
+   .. py:method:: delete()
+      :classmethod:
+
+
+
+.. py:data:: g
+

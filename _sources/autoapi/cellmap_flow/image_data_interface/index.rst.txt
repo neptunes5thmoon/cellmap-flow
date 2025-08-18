@@ -1,0 +1,62 @@
+cellmap_flow.image_data_interface
+=================================
+
+.. py:module:: cellmap_flow.image_data_interface
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   cellmap_flow.image_data_interface.logger
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   cellmap_flow.image_data_interface.ImageDataInterface
+
+
+Module Contents
+---------------
+
+.. py:data:: logger
+
+.. py:class:: ImageDataInterface(dataset_path, voxel_size=None, mode='r', output_voxel_size=None, custom_fill_value=None, concurrency_limit=1, normalize=True)
+
+   .. py:attribute:: path
+
+
+   .. py:attribute:: filetype
+
+
+   .. py:attribute:: swap_axes
+
+
+   .. py:attribute:: offset
+
+
+   .. py:attribute:: custom_fill_value
+      :value: None
+
+
+
+   .. py:attribute:: concurrency_limit
+      :value: 1
+
+
+
+   .. py:attribute:: normalize
+      :value: True
+
+
+
+   .. py:property:: ts
+
+
+   .. py:method:: to_ndarray_ts(roi=None)
+
+

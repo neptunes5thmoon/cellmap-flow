@@ -1,0 +1,66 @@
+cellmap_flow.dashboard.app
+==========================
+
+.. py:module:: cellmap_flow.dashboard.app
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   cellmap_flow.dashboard.app.logger
+   cellmap_flow.dashboard.app.template_dir
+   cellmap_flow.dashboard.app.static_dir
+   cellmap_flow.dashboard.app.app
+   cellmap_flow.dashboard.app.NEUROGLANCER_URL
+   cellmap_flow.dashboard.app.INFERENCE_SERVER
+   cellmap_flow.dashboard.app.CUSTOM_CODE_FOLDER
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   cellmap_flow.dashboard.app.index
+   cellmap_flow.dashboard.app.is_output_segmentation
+   cellmap_flow.dashboard.app.update_equivalences
+   cellmap_flow.dashboard.app.submit_models
+   cellmap_flow.dashboard.app.process
+   cellmap_flow.dashboard.app.create_and_run_app
+
+
+Module Contents
+---------------
+
+.. py:data:: logger
+
+.. py:data:: template_dir
+
+.. py:data:: static_dir
+
+.. py:data:: app
+
+.. py:data:: NEUROGLANCER_URL
+   :value: None
+
+
+.. py:data:: INFERENCE_SERVER
+   :value: None
+
+
+.. py:data:: CUSTOM_CODE_FOLDER
+
+.. py:function:: index()
+
+.. py:function:: is_output_segmentation()
+
+.. py:function:: update_equivalences()
+
+.. py:function:: submit_models()
+
+.. py:function:: process()
+
+.. py:function:: create_and_run_app(neuroglancer_url=None, inference_servers=None)
+
